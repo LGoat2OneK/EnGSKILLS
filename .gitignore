@@ -1,0 +1,33 @@
+# Local skill library (not distributed)
+skills/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and tooling files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and caches
+*.log
+.cache/
+node_modules/
+
+# Build and local artifacts
+dist/
+tmp/
+*.zip
+*.rar
+*.7z
