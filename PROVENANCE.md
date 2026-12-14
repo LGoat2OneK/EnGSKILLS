@@ -29,7 +29,7 @@ Each folder also carries a `SOURCE.md` file with the same information.
 | `attribution` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/attribution` @ `2.14.59` | MIT | verbatim |
 | `brandkit` | [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) | `skills/brandkit` @ `main` | MIT | adapted |
 | `browser-testing-with-devtools` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/browser-testing-with-devtools` @ `0.6.19` | MIT | verbatim |
-| `brutalist-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/brutalist-skill` @ `v1.0` | MIT | verbatim |
+| `brutalist-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/brutalist-skill` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
 | `churn-prevention` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/churn-prevention` @ `2.14.59` | MIT | verbatim |
 | `ci-cd-and-automation` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/ci-cd-and-automation` @ `0.6.0` | MIT | adapted |
 | `co-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/co-marketing` @ `2.14.59` | MIT | verbatim |
@@ -57,7 +57,7 @@ Each folder also carries a `SOURCE.md` file with the same information.
 | `free-tools` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/free-tools` @ `2.14.59` | MIT | adapted |
 | `frontend-ui-engineering` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/frontend-ui-engineering` @ `0.6.0` | MIT | adapted |
 | `git-workflow-and-versioning` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/git-workflow-and-versioning` @ `0.6.19` | MIT | verbatim |
-| `gpt-tasteskill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/gpt-tasteskill` @ `v1.1` | MIT | verbatim |
+| `gpt-tasteskill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/gpt-tasteskill` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
 | `gsap-core` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | `skills/gsap-core` @ `main` | MIT | verbatim |
 | `gsap-frameworks` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | `skills/gsap-frameworks` @ `main` | MIT | verbatim |
 | `gsap-performance` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | `skills/gsap-performance` @ `main` | MIT | verbatim |
@@ -87,7 +87,7 @@ Each folder also carries a `SOURCE.md` file with the same information.
 | `marketing-loops` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/marketing-loops` @ `2.14.59` | MIT | verbatim |
 | `marketing-plan` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/marketing-plan` @ `2.14.59` | MIT | verbatim |
 | `marketing-psychology` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/marketing-psychology` @ `2.14.59` | MIT | adapted |
-| `minimalist-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/minimalist-skill` @ `v1.0` | MIT | verbatim |
+| `minimalist-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/minimalist-skill` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
 | `observability-and-instrumentation` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/observability-and-instrumentation` @ `0.6.19` | MIT | verbatim |
 | `offers` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/offers` @ `2.14.59` | MIT | adapted |
 | `onboarding` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/onboarding` @ `2.14.59` | MIT | verbatim |
@@ -101,7 +101,7 @@ Each folder also carries a `SOURCE.md` file with the same information.
 | `programmatic-seo` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/programmatic-seo` @ `2.14.59` | MIT | verbatim |
 | `prospecting` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/prospecting` @ `2.14.59` | MIT | verbatim |
 | `public-relations` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/public-relations` @ `2.14.59` | MIT | verbatim |
-| `redesign-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/redesign-skill` @ `v1.0` | MIT | verbatim |
+| `redesign-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/redesign-skill` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
 | `referrals` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/referrals` @ `2.14.59` | MIT | verbatim |
 | `reverse-engineer-anything` | [morluto/rea](https://github.com/morluto/rea) | `.agents/skills/reverse-engineer-anything` @ `main` | MIT | adapted |
 | `revops` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/revops` @ `2.14.59` | MIT | verbatim |
@@ -115,12 +115,12 @@ Each folder also carries a `SOURCE.md` file with the same information.
 | `site-architecture` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/site-architecture` @ `2.14.59` | MIT | adapted |
 | `sms` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/sms` @ `2.14.59` | MIT | verbatim |
 | `social` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `skills/social` @ `2.14.59` | MIT | verbatim |
-| `soft-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/soft-skill` @ `v1.0` | MIT | verbatim |
+| `soft-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/soft-skill` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
 | `source-driven-development` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/source-driven-development` @ `0.6.0` | MIT | adapted |
 | `spec-driven-development` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/spec-driven-development` @ `0.6.19` | MIT | verbatim |
-| `stitch-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/stitch-skill` @ `v1.0` | MIT | verbatim |
-| `taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/taste-skill` @ `v2 experimental (2.x line)` | MIT | verbatim |
-| `taste-skill-v1` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/taste-skill-v1` @ `2.0.0` | MIT | verbatim |
+| `stitch-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/stitch-skill` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
+| `taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/taste-skill` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
+| `taste-skill-v1` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `skills/taste-skill-v1` @ `e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58` | MIT | verbatim |
 | `test-driven-development` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `skills/test-driven-development` @ `0.6.19` | MIT | verbatim |
 | `understand` | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | `understand-anything-plugin/skills/understand` @ `2.9.8` | MIT | verbatim |
 | `understand-chat` | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | `understand-anything-plugin/skills/understand-chat` @ `2.9.8` | MIT | adapted |
@@ -143,10 +143,11 @@ The design and taste skills (`brutalist-skill`, `gpt-tasteskill`,
 `minimalist-skill`, `output-skill`, `redesign-skill`, `soft-skill`,
 `stitch-skill`, `taste-skill`, `taste-skill-v1`) come from
 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), MIT License.
-Upstream reorganized its releases: the current repository ships the core
-`taste-skill` folder, while the classic skills moved to companion
-repositories and tags. The paths and tags above identify the release each
-folder was taken from.
+Each of these folders was checked against commit
+`e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58`: the instruction bodies are
+identical, and only the YAML description was rewritten for the catalogue.
+Upstream later reorganized its releases, so the current default branch no
+longer carries every folder.
 
 ### karpathy-guidelines
 

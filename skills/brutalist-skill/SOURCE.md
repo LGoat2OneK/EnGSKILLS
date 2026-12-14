@@ -1,7 +1,7 @@
 # Source
 
 - Skill: `brutalist-skill`
-- Upstream: https://github.com/Leonxlnx/taste-skill/tree/v1.0/skills/brutalist-skill
+- Upstream: https://github.com/Leonxlnx/taste-skill/tree/e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58/skills/brutalist-skill
 - Repository: https://github.com/Leonxlnx/taste-skill
 - License: MIT
 - Copyright: (c) 2026 Leonxlnx

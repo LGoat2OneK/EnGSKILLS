@@ -1,7 +1,7 @@
 # Source
 
 - Skill: `taste-skill`
-- Upstream: https://github.com/Leonxlnx/taste-skill/tree/v2 experimental (2.x line)/skills/taste-skill
+- Upstream: https://github.com/Leonxlnx/taste-skill/tree/e79ca9ec7e071eb3a3b623c4fb752e853fc3ed58/skills/taste-skill
 - Repository: https://github.com/Leonxlnx/taste-skill
 - License: MIT
 - Copyright: (c) 2026 Leonxlnx
