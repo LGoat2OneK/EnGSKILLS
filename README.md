@@ -4,8 +4,15 @@ EnGSKILLS is a structured catalogue of 115 engineering, design, marketing, and m
 
 Created by Mohamed ELANANI. This repository contains the viewer, the catalogue data, and original descriptions. It does not redistribute the underlying skill files, which remain with their original authors and sources.
 
+## Website preview
+
+![EnGSKILLS catalogue viewer showing the header, category filters, search field, and skill cards](skill-shelf/website_guide_prev.png)
+
+The catalogue viewer with category filters, full-text search, and skill cards.
+
 ## Contents
 
+- [Website preview](#website-preview)
 - [Overview](#overview)
 - [Repository layout](#repository-layout)
 - [Skill catalogue](#skill-catalogue)
