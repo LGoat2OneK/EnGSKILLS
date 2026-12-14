@@ -2,7 +2,7 @@
 
 EnGSKILLS is a structured catalogue of 115 engineering, design, marketing, and media skills, organized into seven categories and presented through a static, searchable interface.
 
-Created by Mohamed ELANANI. This repository contains the viewer, the catalogue data, and original descriptions. It does not redistribute the underlying skill files, which remain with their original authors and sources.
+Created by Mohamed ELANANI. This repository contains the viewer, the catalogue data, and the 115 skill folders under `skills/`. Every skill folder records its upstream repository, path, license, and modification status in `PROVENANCE.md` and in a local `SOURCE.md`.
 
 ## Website preview
 
@@ -21,6 +21,7 @@ The catalogue viewer with category filters, full-text search, and skill cards.
 - [Validation](#validation)
 - [Privacy and network requests](#privacy-and-network-requests)
 - [Licensing](#licensing)
+- [Provenance](#provenance)
 - [Third-party references](#third-party-references)
 - [Compatibility](#compatibility)
 
@@ -36,7 +37,8 @@ Key properties:
 - Light and dark themes with a persisted preference
 - Print styles that render the full catalogue on paper
 - Single source of truth in `skill-shelf/data.js`
-- No third-party skill files bundled in this repository
+- 115 skill folders under `skills/`, each with a `SOURCE.md` and a per-skill entry in `PROVENANCE.md`
+- Third-party content distributed only under verified permissive licenses
 
 ## Repository layout
 
@@ -44,10 +46,13 @@ Key properties:
 - `skill-shelf/styles.css` - layout, themes, interaction states, and print rules
 - `skill-shelf/app.js` - rendering, filtering, search, dialog, theme, and motion
 - `skill-shelf/data.js` - category definitions and all 115 skill records
+- `skills/` - 115 skill folders, each with `SKILL.md` and `SOURCE.md`
 - `scripts/validate-data.js` - schema and count validation
 - `README.md` - project documentation and the complete skill index
 - `LICENSE` - MIT license covering the original code and catalogue text
-- `THIRD_PARTY_NOTICES.md` - upstream sources, licenses, and CDN disclosures
+- `PROVENANCE.md` - per-skill upstream source, path, tag, license, and status
+- `THIRD_PARTY_LICENSES.md` - full license texts and copyright notices
+- `THIRD_PARTY_NOTICES.md` - CDN, dependency, and trademark disclosures
 - `CONTRIBUTING.md` - contribution and provenance rules
 
 ## Skill catalogue
@@ -279,27 +284,42 @@ These services receive the visitor's IP address and standard request metadata. F
 
 ## Licensing
 
-The original code, catalogue structure, and descriptions in this repository are released under the MIT License. See `LICENSE`.
+The original code, catalogue structure, and catalogue descriptions are released under the MIT License. See `LICENSE`.
 
-The skill files themselves are not part of this repository and are not relicensed here. Upstream projects, authors, and license terms are listed in `THIRD_PARTY_NOTICES.md`. Do not add third-party skill content to this repository unless its license permits redistribution and the source is recorded.
+Third-party skill content in `skills/` remains under its upstream licenses. The full texts and copyright notices are in `THIRD_PARTY_LICENSES.md`. Every folder carries a `SOURCE.md`, and every skill is listed in `PROVENANCE.md`.
+
+In summary:
+
+- The MIT-licensed collections permit redistribution and modification provided the copyright notice and permission notice travel with the files. Both are included in `THIRD_PARTY_LICENSES.md`.
+- `unslop` is distributed under CC BY 4.0. Attribution is provided, changes are indicated, and the license is linked.
+- Some folders are adapted: the YAML description was rewritten for the catalogue, and in a few cases instruction text was trimmed or reorganized. Those folders are marked `adapted` in `PROVENANCE.md`.
 
 Platform names such as Google Ads, Meta, LinkedIn, and GSAP are trademarks of their respective owners and are used descriptively only. This project is not affiliated with or endorsed by any platform or upstream author.
 
+## Provenance
+
+`PROVENANCE.md` lists all 115 skills with their upstream repository, path, release reference, license, and status. Each folder's `SOURCE.md` carries the same record, so the origin travels with the files if a folder is copied elsewhere.
+
+If you are an upstream author and want a correction, added attribution, or removal, open an issue with the skill identifier and the relevant source you control. The affected folder will be updated or removed.
+
 ## Third-party references
 
-The catalogue is informed by public skill collections. The following sources were verified from embedded metadata:
+The skill folders come from these upstream collections, all under permissive licenses:
 
 - `coreyhaines31/marketingskills` (MIT)
-- `AgriciDaniel/claude-ads` (MIT)
-- `Knowatoa/ai-visibility-skills` (MIT)
-- `ConversionKit/conversion-tracking` (MIT)
+- `addyosmani/agent-skills` (MIT)
 - `Egonex-AI/Understand-Anything` (MIT)
+- `Leonxlnx/taste-skill` (MIT)
+- `greensock/gsap-skills` (MIT)
+- `Leonxlnx/imagegen-skills` (MIT)
+- `higgsfield-ai/skills` (MIT)
+- `vercel-labs/skills` (MIT)
 - `morluto/rea` (MIT)
-- `retieedra-profound/skills-marketing-library` (MIT)
-- `anthropics/claude-plugins-official` (Apache-2.0)
+- `cloudflare/security-audit-skill` (MIT)
+- `lrstanley/skills` (MIT)
 - `unslop` by Damir Sokolovsky (CC BY 4.0)
 
-See `THIRD_PARTY_NOTICES.md` for the full list and notes.
+See `PROVENANCE.md` for the per-skill mapping and `THIRD_PARTY_LICENSES.md` for the notices.
 
 ## Compatibility
 

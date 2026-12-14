@@ -4,10 +4,10 @@ Contributions to the viewer, catalogue structure, and descriptions are welcome.
 
 ## Ground rules
 
-- Do not add third-party skill files to this repository. The catalogue describes skills; it does not redistribute them.
-- Every new catalogue entry must record its upstream source and license in the pull request.
-- Only add content whose license permits redistribution. Content with no detected license, an unavailable source, or unclear provenance is rejected.
-- Descriptions must be original summaries. Do not copy upstream text.
+- Skill files are welcome only when their license permits redistribution and the upstream source is recorded. Every skill folder must contain a `SOURCE.md` and a matching row in `PROVENANCE.md`.
+- Do not add content with no detected license, an unavailable source, or unclear provenance.
+- When a skill is adapted, mark it `adapted` in `PROVENANCE.md` and keep the upstream copyright notice in `THIRD_PARTY_LICENSES.md`.
+- Descriptions in the catalogue must be original summaries. Do not copy upstream text into `skill-shelf/data.js`.
 - Keep identifiers lowercase kebab-case and unique.
 - No emojis, no tracking, no analytics, no external requests beyond the documented CDNs.
 

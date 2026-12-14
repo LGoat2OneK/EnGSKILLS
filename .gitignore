@@ -1,6 +1,3 @@
-# Local skill library (not distributed)
-skills/
-
 # Environment and secrets
 .env
 .env.*
