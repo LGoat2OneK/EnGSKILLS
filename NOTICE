@@ -1,0 +1,15 @@
+# Scope of the Repository License
+
+The MIT License in `LICENSE` covers the original EnGSKILLS work: the viewer
+code in `skill-shelf/`, the catalogue structure and descriptions, the
+validation script, and the project documentation.
+
+Third-party skill files under `skills/` are not relicensed by that MIT License.
+They remain under the upstream licenses recorded in:
+
+- `PROVENANCE.md` - per-skill source, path, commit or release, license, status
+- `THIRD_PARTY_LICENSES.md` - full license texts and copyright notices
+- `skills/<id>/SOURCE.md` - per-folder source record
+
+Upstream licenses in use: MIT and Creative Commons Attribution 4.0
+International. No other terms apply to the third-party content.

@@ -50,6 +50,7 @@ Key properties:
 - `scripts/validate-data.js` - schema and count validation
 - `README.md` - project documentation and the complete skill index
 - `LICENSE` - MIT license covering the original code and catalogue text
+- `NOTICE` - scope of that license and where third-party terms live
 - `PROVENANCE.md` - per-skill upstream source, path, tag, license, and status
 - `THIRD_PARTY_LICENSES.md` - full license texts and copyright notices
 - `THIRD_PARTY_NOTICES.md` - CDN, dependency, and trademark disclosures
@@ -284,7 +285,7 @@ These services receive the visitor's IP address and standard request metadata. F
 
 ## Licensing
 
-The original code, catalogue structure, and catalogue descriptions are released under the MIT License. See `LICENSE`.
+The original code, catalogue structure, and catalogue descriptions are released under the MIT License. See `LICENSE`. That license does not cover the third-party skill files; see `NOTICE`.
 
 Third-party skill content in `skills/` remains under its upstream licenses. The full texts and copyright notices are in `THIRD_PARTY_LICENSES.md`. Every folder carries a `SOURCE.md`, and every skill is listed in `PROVENANCE.md`.
 

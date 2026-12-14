@@ -2,10 +2,6 @@ MIT License
 
 Copyright (c) 2026 Mohamed ELANANI
 
-Scope: this license covers the original EnGSKILLS code, catalogue data, and
-documentation. Third-party skill files under `skills/` remain under their
-upstream licenses, recorded in `PROVENANCE.md` and `THIRD_PARTY_LICENSES.md`.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
